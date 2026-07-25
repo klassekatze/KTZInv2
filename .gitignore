@@ -12,3 +12,6 @@ obj/
 *.editorconfig
 *.json
 MDK/whitelist.cache
+
+mdk.local.ini
+*.mdk.local.ini
