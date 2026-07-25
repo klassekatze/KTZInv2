@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.zip
+*.exe
+*.dll
+*.pdb
+*.suo
+*.user
+*.lnk
+*.cache
+*.editorconfig
+*.json
+MDK/whitelist.cache
